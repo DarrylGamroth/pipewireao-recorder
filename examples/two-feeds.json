@@ -1,0 +1,9 @@
+{
+  "max_input_bytes": 1048576,
+  "feeds": [
+    {"name":"grid","element":"u16","layout":"column_major","shape":[2,3],
+     "axes":["x","y"],"units":"count","slots":16,"rows_per_file":8},
+    {"name":"trace","element":"f32","layout":"row_major","shape":[3],
+     "slots":16,"rows_per_file":8}
+  ]
+}

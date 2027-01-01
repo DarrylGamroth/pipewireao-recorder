@@ -1,0 +1,25 @@
+[package]
+name = "record-stream"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+repository = "https://github.com/DarrylGamroth/pipewireao-recorder"
+description = "Passive recording of PipeWireAO array streams into independent Vortex feeds"
+readme = "README.md"
+publish = false
+
+[dependencies]
+anyhow = "1"
+pipewire = { package = "pipewire-ao", git = "https://github.com/DarrylGamroth/PipeWireAO-rs.git", rev = "df9d6b8bf8fffb5f5947a4e93ddeb8251875ee11" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rustix = { version = "1", features = ["time"] }
+vortex-stream = { git = "https://github.com/DarrylGamroth/vortex-stream.git", rev = "8d0a2b3fa167cbf041c840b8fc6c53eba7d6cd14", features = ["shared-live", "pipelines"] }
+vortex = { git = "https://github.com/vortex-data/vortex.git", rev = "dbb05aa271ab9a0039d73f29cf0e5c204e2f35a1", features = ["tensor"] }
+vortex-tensor = { git = "https://github.com/vortex-data/vortex.git", rev = "dbb05aa271ab9a0039d73f29cf0e5c204e2f35a1", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"
+vortex-allocation-count = { git = "https://github.com/DarrylGamroth/vortex-stream.git", rev = "8d0a2b3fa167cbf041c840b8fc6c53eba7d6cd14" }
+rustix = { version = "1", features = ["thread"] }
