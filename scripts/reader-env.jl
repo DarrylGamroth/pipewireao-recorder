@@ -8,5 +8,7 @@ end
 if !any(r -> r.name == "DarrylGamrothRegistry", registries)
     url = "https://github.com/DarrylGamroth/PackageRegistry.git"
     Pkg.Registry.add(Pkg.RegistrySpec(; url))
+else
+    Pkg.Registry.update("DarrylGamrothRegistry")
 end
-Pkg.add(PackageSpec(name = "VortexStreams", version = v"0.1.0"))
+Pkg.add(PackageSpec(name = "VortexStreams", version = v"0.1.1"))
