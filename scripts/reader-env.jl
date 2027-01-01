@@ -11,4 +11,4 @@ if !any(r -> r.name == "DarrylGamrothRegistry", registries)
 else
     Pkg.Registry.update("DarrylGamrothRegistry")
 end
-Pkg.add(PackageSpec(name = "VortexStreams", version = v"0.1.1"))
+Pkg.add(PackageSpec(name = "VortexStreams", version = v"0.1.2"))
